@@ -65,7 +65,7 @@ setup(
     packages = PEP420PackageFinder.find('src'),
     package_dir = { '': 'src' },
     ext_modules = [ ca_extension ],
-    python_requires = '>= 3.5',
+    python_requires = '>= 3.8',
     setup_requires = [ 'setuptools_scm' ],
     install_requires = [],
     extras_require = {
